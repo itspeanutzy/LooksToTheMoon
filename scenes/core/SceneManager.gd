@@ -8,7 +8,7 @@ var timeline_sequence = {
 	1: ["prologue"],
 	2: ["cycle1", "cycle2intro"],
 	3: ["cycle2end", "cycle3intro"],
-	4: ["cycle3end", "cycle3end2", "cycle4intro"],
+	4: ["cycle3end"],
 	5: ["cycle4end"]
 }
 

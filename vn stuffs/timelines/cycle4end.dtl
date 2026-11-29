@@ -1,11 +1,11 @@
 [background arg="res://assets/backgrounds/Krishark Sea Sunny.png" fade="0.0"]
 audio music "res://assets/audio/music/styrmir.ogg"
 join Seyche left [animation="Bounce In" length="0.0"]
-join Strymir (Contemplate) left [animation="Bounce In" length="0.0"]
+join Strymir (Contemplate) right [animation="Bounce In" length="0.0"]
 Strymir: Hmm...
 Seyche: How did I do  sir?
 Strymir: ...
-Seyche: There are some that will need corrections.
+Strymir: There are some that will need corrections.
 Seyche (Uncomfortable): ...
 Strymir: But I would say this is more tolerable.
 Strymir: You have proven yourself worthy, congratulations.
